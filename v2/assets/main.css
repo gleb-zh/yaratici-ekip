@@ -2017,3 +2017,12 @@ input:focus-visible {
   .tr-founder-grid { grid-template-columns: 1fr; }
   .tr-founder-card { min-height: 0; }
 }
+
+/* Clock and character layers are HTML overlays above the SVG room (Safari-safe). */
+.tr-stage-overlay {
+  position: absolute;
+  z-index: 2;
+  overflow: visible;
+  pointer-events: none;
+}
+.tr-stage-overlay > * { pointer-events: auto; }

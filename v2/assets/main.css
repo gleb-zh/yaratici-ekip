@@ -1644,6 +1644,7 @@ input:focus-visible {
 
 .tr-h1 {
   max-width: 900px;
+  min-height: 2.5em;
   color: #fffaf3;
   font-family: var(--pixel);
   font-size: clamp(1.7rem, 4.1vw, 3.2rem);
@@ -1731,6 +1732,47 @@ input:focus-visible {
   font-size: 16px;
   letter-spacing: 0.02em;
 }
+
+/* Keep the founders as characters in the room, not profile cards over the scene. */
+.tr-seat .tr-person {
+  width: 100% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tr-seat .tr-frame {
+  width: 100%;
+  height: auto !important;
+  margin: 0 !important;
+  overflow: visible;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+.tr-seat .tr-avatar {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 12 / 14;
+}
+
+.tr-seat .tr-person-name {
+  position: relative;
+  z-index: 1;
+  order: -1;
+  width: max-content;
+  margin: 0 auto 4px;
+  padding: 1px 8px;
+  border: 2px solid #fffaf3;
+  background: #0a0b0f;
+  box-shadow: 3px 3px 0 var(--red);
+  font-size: 15px;
+}
+
+.tr-seat .tr-person-role { display: none; }
+.tr-seat .tr-person:hover { transform: none; }
 
 .tr-bottom {
   padding-top: 8px;
@@ -1857,21 +1899,23 @@ input:focus-visible {
 @media (min-width: 768px) {
   .tr-hero-body { padding-top: clamp(42px, 5vw, 68px); }
   .tr-stage { width: min(100% - 48px, 1420px); }
+  .tr-stage { margin-top: 18px; }
   .tr-clock { width: 76%; padding: 15px 16px 10px; }
 }
 
 @media (max-width: 767px) {
   .tr-top { min-height: 70px; }
   .tr-hero-body { padding: 38px 14px 0; }
-  .tr-h1 { font-size: clamp(1.4rem, 6.3vw, 2rem); text-shadow: 2px 2px 0 #76060d; }
+  .tr-h1 { min-height: 3.6em; font-size: clamp(1.25rem, 5.8vw, 1.8rem); line-height: 1.22; text-shadow: 2px 2px 0 #76060d; }
   .tr-sub { font-size: 13px; }
-  .tr-stage { width: 100%; margin-top: 0; }
+  .tr-stage { width: 100%; margin-top: 42px; }
   .tr-clkpos { height: 400px; }
   .tr-clock { width: 92%; padding: 8px 5px 6px; outline-width: 2px; }
   .tr-clock .tr-cell b { font-size: clamp(29px, 9vw, 56px) !important; }
   .tr-clock .tr-cell + .tr-cell::before { font-size: clamp(28px, 8vw, 46px); }
-  .tr-clock .tr-cell span { font-size: clamp(7px, 2vw, 9px) !important; }
+  .tr-clock .tr-cell span { font-size: 9px !important; letter-spacing: 0.06em; }
   .tr-seat .tr-person-name { font-size: 13px; }
+  .tr-seat .tr-team { transform: scale(1.2); transform-origin: center bottom; }
   .tr-bottom { padding-bottom: 30px; }
 }
 

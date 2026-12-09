@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" fill="none">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38285F"/><stop offset=".5" stop-color="#30254E"/><stop offset="1" stop-color="#201C3C"/></linearGradient>
+  <linearGradient id="side" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#221B3F"/><stop offset=".5" stop-color="#48305E"/><stop offset="1" stop-color="#2C2148"/></linearGradient>
+  <linearGradient id="floor" x1=".4" y1="0" x2=".5" y2="1"><stop stop-color="#3D315C"/><stop offset="1" stop-color="#1B1937"/></linearGradient>
+  <linearGradient id="desk" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#D17B65"/><stop offset=".55" stop-color="#8F4E61"/><stop offset="1" stop-color="#56354E"/></linearGradient>
+  <linearGradient id="window" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#4C67A1"/><stop offset=".55" stop-color="#B558A1"/><stop offset="1" stop-color="#F58C7A"/></linearGradient>
+  <linearGradient id="hood" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#83A766"/><stop offset="1" stop-color="#405B55"/></linearGradient>
+  <linearGradient id="sudeTop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#513C79"/><stop offset="1" stop-color="#272643"/></linearGradient>
+  <radialGradient id="lampGlow"><stop stop-color="#FFD49A" stop-opacity=".72"/><stop offset="1" stop-color="#FFB47D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="windowGlow"><stop stop-color="#F07FA1" stop-opacity=".42"/><stop offset="1" stop-color="#A26CFF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="glow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="3" cy="7" r=".8" fill="#fff" opacity=".13"/><circle cx="55" cy="33" r=".7" fill="#FBC8C0" opacity=".18"/><circle cx="22" cy="70" r=".6" fill="#fff" opacity=".15"/><circle cx="78" cy="79" r=".8" fill="#DCC4FF" opacity=".18"/></pattern>
+</defs>
+<!-- box-like studio, viewed from a human-height camera -->
+<path d="M0 0h1440v609H0z" fill="url(#wall)"/>
+<path d="M0 0h158v635L0 711z" fill="url(#side)"/>
+<path d="M1280 0h160v711l-160-76z" fill="#241D40"/>
+<path d="M0 620l158 15h1122l160-15v250H0z" fill="url(#floor)"/>
+<path d="M0 620l158 15h1122l160-15" stroke="#F49A8E" stroke-opacity=".58" stroke-width="3"/>
+<!-- room structure and warm wall wash -->
+<path d="M158 0h1122v635H158z" fill="url(#wall)"/>
+<ellipse cx="744" cy="480" rx="490" ry="250" fill="url(#windowGlow)"/>
+<path d="M158 78h1122M158 605h1122" stroke="#B99AEB" stroke-opacity=".18" stroke-width="2"/>
+<path d="M183 83v510M1256 83v510" stroke="#140F2C" stroke-opacity=".45" stroke-width="12"/>
+<path d="M210 93h1014" stroke="#FFB486" stroke-opacity=".55" stroke-width="3" filter="url(#glow)"/>
+<!-- large dusk window and skyline -->
+<rect x="58" y="145" width="397" height="300" rx="8" fill="#191532" stroke="#DDA8C2" stroke-opacity=".7" stroke-width="5"/>
+<rect x="70" y="157" width="373" height="276" rx="3" fill="url(#window)"/>
+<ellipse cx="256" cy="342" rx="200" ry="145" fill="url(#windowGlow)"/>
+<path d="M70 361h373v72H70z" fill="#232347" fill-opacity=".75"/>
+<path d="M70 386l36-3v-51h29v40l39-7v-80h34v75l37-9v-47h38v48l40-6v-71h34v75l39-8v-40h47v131H70z" fill="#252449"/>
+<path d="M115 323h7m-7 19h7m88-54h7m-7 18h7m73 8h8m76-31h7m-7 17h7m69 21h7" stroke="#FFD48E" stroke-width="4" stroke-linecap="round"/>
+<path d="M256 157v276M70 303h373" stroke="#DDA8C2" stroke-opacity=".63" stroke-width="5"/>
+<path d="M72 436h369" stroke="#FFBFA2" stroke-width="6"/>
+<!-- pinboard: idea cards, project thumbnail, sound waveform -->
+<rect x="500" y="137" width="316" height="183" rx="9" fill="#231C3D" stroke="#A985C5" stroke-width="4"/>
+<path d="M519 156h278v145H519z" fill="#D7B6A3" fill-opacity=".11"/>
+<rect x="537" y="171" width="95" height="108" rx="4" fill="#F1C398" transform="rotate(-3 537 171)"/>
+<path d="M552 195h54m-54 13h41m-41 13h47" stroke="#8D5671" stroke-width="4" stroke-linecap="round"/>
+<rect x="653" y="174" width="121" height="69" rx="4" fill="#4A4677"/>
+<path d="M653 225q30-48 54-18t67-22v58H653z" fill="#E28691"/>
+<path d="M653 226q34-25 56-9t65-18" stroke="#FFD28F" stroke-width="3"/>
+<rect x="661" y="256" width="82" height="7" rx="3.5" fill="#B59BCC"/><rect x="661" y="270" width="57" height="6" rx="3" fill="#786A9B"/>
+<circle cx="553" cy="158" r="5" fill="#FF9278"/><circle cx="786" cy="158" r="5" fill="#F5C27C"/>
+<!-- right shelves and equipment -->
+<path d="M1022 176h324v15h-324zm0 102h324v15h-324zm0 102h324v15h-324z" fill="#17142D" stroke="#A880A9" stroke-opacity=".6" stroke-width="2"/>
+<rect x="1043" y="129" width="94" height="45" rx="3" fill="#3D3764" stroke="#D88D99" stroke-width="3"/><path d="M1055 163q20-30 39-10t31-14v34h-70z" fill="#EF947C"/>
+<rect x="1162" y="131" width="63" height="43" rx="4" fill="#17142D" stroke="#846B9B" stroke-width="3"/><circle cx="1187" cy="152" r="12" fill="#AF8BC4"/><circle cx="1187" cy="152" r="5" fill="#24203D"/><circle cx="1209" cy="152" r="3" fill="#F4B784"/>
+<rect x="1261" y="142" width="59" height="31" rx="3" fill="#433052"/><path d="M1272 151h5v13h-5zm10-6h5v19h-5zm10 9h5v10h-5zm10-12h5v22h-5z" fill="#E48B99"/>
+<path d="M1048 296v81m25-81v81m25-81v81" stroke="#E3938A" stroke-width="8"/><path d="M1038 371h72" stroke="#FFCB8A" stroke-width="4"/>
+<path d="M1162 320h99" stroke="#8170A6" stroke-width="3"/><path d="M1176 322v48m24-48v48m24-48v48" stroke="#C78EA4" stroke-width="3"/>
+<!-- side-table plant and lamp -->
+<ellipse cx="1030" cy="582" rx="145" ry="96" fill="url(#lampGlow)" opacity=".32"/>
+<path d="M1218 567h115l-12 41h-91z" fill="#714C66"/><path d="M1239 565v-86m0 29q-45-8-36-44 42 6 36 44m1-5q31-14 44-47-38-2-44 47m-4-35q-17-28-4-54 29 24 4 54" fill="#8DAE79" stroke="#B8C892" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1235 462l-45-18m44 7 33-26m-34 0-10-34" stroke="#8DAE79" stroke-width="7" stroke-linecap="round"/>
+<path d="M120 563h139l-15 39H136z" fill="#A45662"/><path d="M190 559v-60m0 23q-43 0-37-37 32 2 37 37m0-13q39-9 45-43-35-1-45 43m-3-24q-26-15-22-45 27 9 22 45" stroke="#98B980" stroke-width="7" stroke-linecap="round"/>
+<!-- people: behind the production desk -->
+<ellipse cx="476" cy="590" rx="132" ry="25" fill="#0E102B" opacity=".55" filter="url(#shadow)"/>
+<ellipse cx="967" cy="590" rx="132" ry="25" fill="#0E102B" opacity=".55" filter="url(#shadow)"/>
+<!-- Gleb, green oversized hoodie -->
+<path d="M394 493q7-81 82-88 72 7 82 87l19 90H373z" fill="url(#hood)" stroke="#223E43" stroke-width="7" stroke-linejoin="round"/>
+<path d="M405 483q-36 17-42 72l17 25 39-43m124-54q37 20 39 72l-18 25-38-43" fill="#536F5C" stroke="#263D43" stroke-width="6" stroke-linejoin="round"/>
+<path d="M448 411q1-53 42-59 45 8 49 60l-15 63h-62z" fill="#CF956E" stroke="#533B4B" stroke-width="5"/>
+<path d="M443 421q-16-58 23-82 60-22 82 25l-5 57-15-41q-28-11-56-2l-12 48z" fill="#473E48"/>
+<path d="M450 400q17-12 31-5m26-1q17-8 31 3" stroke="#34293B" stroke-width="6" stroke-linecap="round"/>
+<path d="M459 432q10-11 20 0-10 11-20 0m33 0q10-11 20 0-10 11-20 0" fill="#FFF1D9"/><circle cx="469" cy="432" r="4" fill="#262039"/><circle cx="502" cy="432" r="4" fill="#262039"/>
+<path d="M488 437l-4 12 8 2" stroke="#A96969" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482 457q16 15 32-1" stroke="#713F52" stroke-width="7" stroke-linecap="round"/><path d="M487 456q10 5 20 0" stroke="#F0B7A2" stroke-width="3" stroke-linecap="round"/>
+<path d="M445 433q-13-6-14 8t15 14m101-23q13-6 14 8t-15 14" fill="#C78768" stroke="#714D54" stroke-width="3"/>
+<path d="M462 483l23 23 20-21m-20 23v29" stroke="#A6B67D" stroke-width="5" stroke-linecap="round"/>
+<path d="M400 567h44l-7 42h-48zm93 0h45l14 42h-48z" fill="#2B2943"/>
+<!-- Sude -->
+<path d="M891 493q12-80 81-88 72 8 82 87l16 91H872z" fill="url(#sudeTop)" stroke="#29243E" stroke-width="7" stroke-linejoin="round"/>
+<path d="M902 485q-34 18-39 70l20 25 39-45m122-51q35 20 39 72l-20 23-38-44" fill="#3A315D" stroke="#29243E" stroke-width="6" stroke-linejoin="round"/>
+<path d="M940 410q3-58 43-62 48 7 51 62l-13 68h-67z" fill="#D99A75" stroke="#5A3A4C" stroke-width="5"/>
+<path d="M931 431q-18-77 22-103 61-19 92 30l-3 69-20-56q-20-13-51-7l-23 63z" fill="#211B36"/>
+<path d="M940 399q17-12 31-5m29-1q17-8 31 3" stroke="#30213B" stroke-width="6" stroke-linecap="round"/>
+<path d="M948 432q10-11 20 0-10 11-20 0m34 0q10-11 20 0-10 11-20 0" fill="#FFF1D9"/><circle cx="958" cy="432" r="4" fill="#262039"/><circle cx="992" cy="432" r="4" fill="#262039"/>
+<path d="M977 437l-4 12 8 2" stroke="#AB6D69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M972 456q17 13 32-2" stroke="#783F56" stroke-width="7" stroke-linecap="round"/><path d="M977 455q10 5 20 0" stroke="#F0B7A2" stroke-width="3" stroke-linecap="round"/>
+<path d="M937 433q-13-6-14 8t15 14m99-23q13-6 14 8t-15 14" fill="#D39173" stroke="#714D54" stroke-width="3"/>
+<path d="M971 486l22 22 20-22m-20 23v28" stroke="#F2C073" stroke-width="5" stroke-linecap="round"/>
+<path d="M903 567h44l-7 42h-48zm93 0h45l14 42h-48z" fill="#282541"/>
+<!-- studio desk and tapered legs -->
+<ellipse cx="729" cy="735" rx="560" ry="83" fill="#090B21" opacity=".6" filter="url(#shadow)"/>
+<path d="M287 587l858-8 93 71-1047 3z" fill="url(#desk)" stroke="#F7A17F" stroke-opacity=".72" stroke-width="4"/>
+<path d="M191 653l1047-3-21 158-987 3z" fill="#49304D" stroke="#241A39" stroke-width="8"/>
+<path d="M191 653l1047-3-7 34-1034 5z" fill="#F48978" fill-opacity=".55"/>
+<path d="M354 693h225v78H354z" fill="#55344E" stroke="#9E6678" stroke-width="3"/><path d="M365 703h203v58H365z" stroke="#CB8E88" stroke-opacity=".58" stroke-width="2"/>
+<path d="M608 691h220v78H608z" fill="#4C304B" stroke="#9E6678" stroke-width="3"/><path d="M619 702h198v58H619z" stroke="#CB8E88" stroke-opacity=".58" stroke-width="2"/>
+<rect x="450" y="724" width="34" height="7" rx="3.5" fill="#E6A087"/><rect x="700" y="722" width="34" height="7" rx="3.5" fill="#E6A087"/>
+<path d="M900 701h204v48H900z" fill="#3C2A46" stroke="#8E6278" stroke-width="3"/><circle cx="923" cy="724" r="5" fill="#D6A38F"/><circle cx="943" cy="724" r="5" fill="#D6A38F"/>
+<path d="M276 674l-23 137m930-140 33 141" stroke="#B47A79" stroke-width="20" stroke-linecap="round"/>
+<path d="M251 814h64m868 0h70" stroke="#E9A184" stroke-width="16" stroke-linecap="round"/>
+<!-- central physical countdown screen with a distinct desk stand -->
+<path d="M504 568l30-22h372l30 22v20H504z" fill="#38223D" stroke="#F7B08D" stroke-width="5"/>
+<path d="M540 563v-94q0-13 13-13h334q13 0 13 13v94z" fill="#17152F" stroke="#FFBA9A" stroke-width="5"/>
+<path d="M554 548v-77h332v77z" fill="#251B3D" stroke="#9F708D" stroke-width="2"/>
+<path d="M682 585v24m72-24v24m-94 1h115" stroke="#F6B38C" stroke-width="8" stroke-linecap="round"/>
+<!-- desk gear -->
+<path d="M354 546h117l8 12-8 8H354z" fill="#DCCDE4"/><path d="M371 546l22-45h39l24 45" fill="#17162F" stroke="#F8AD92" stroke-width="4"/><circle cx="416" cy="524" r="16" fill="#695887" stroke="#D9B0CA" stroke-width="4"/><circle cx="416" cy="524" r="6" fill="#17152B"/>
+<rect x="970" y="538" width="109" height="12" rx="6" fill="#2B2343"/><path d="M993 539v-54q29-23 59 0v54" fill="#24213C" stroke="#B18BB4" stroke-width="4"/><circle cx="1022" cy="500" r="13" fill="#8C7DA5"/><circle cx="1022" cy="500" r="7" fill="#1B1932"/><path d="M1005 514h37" stroke="#FFAE8E" stroke-width="3"/>
+<path d="M818 563h107v13H818z" fill="#342642"/><path d="M826 561l43-27 45 28" fill="#26213C" stroke="#E8A78B" stroke-width="3"/><rect x="848" y="539" width="42" height="24" rx="3" fill="#58547B"/>
+<path d="M535 585h-75l8-34h58z" fill="#D28B75"/><path d="M474 548q-9-25 6-35h32q18 10 9 35" fill="#F4C5A0"/><path d="M482 535h28" stroke="#B36A68" stroke-width="4"/>
+<path d="M1143 589q-10-19 8-28h29q17 12 5 28" fill="#F6D0AB"/><path d="M1145 572h38" stroke="#A65D6C" stroke-width="4"/>
+<!-- floorboards and reflected colored light -->
+<path d="M0 706l1440 0M0 786l1440 0M0 842h1440" stroke="#B190C0" stroke-opacity=".13" stroke-width="2"/>
+<path d="M240 635l-160 235m410-235-73 235m372-235 0 235m375-235 73 235m165-235 160 235" stroke="#B190C0" stroke-opacity=".1" stroke-width="2"/>
+<path d="M380 670q80 30 178 26m332-7q83-24 168-31" stroke="#FB9B9C" stroke-opacity=".24" stroke-width="18" filter="url(#glow)"/>
+<!-- dust and restrained grain -->
+<path d="M480 115h2m248 20h2m198-61h2m-572 70h2m632 114h2m-355 90h2m474-76h2" stroke="#FFDCA6" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+<path d="M0 0h1440v870H0z" fill="url(#grain)" opacity=".45"/>
+<rect x="1" y="1" width="1438" height="868" rx="3" stroke="#F4C2B6" stroke-opacity=".36" stroke-width="2"/>
+</svg>

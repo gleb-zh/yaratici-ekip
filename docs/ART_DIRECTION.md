@@ -26,13 +26,13 @@ Borrow the *visual principles* of Girco and the user-supplied references, not th
 
 | Element | Direction |
 |---|---|
-| Composition | Strong focal subject, clear foreground / subject / middle ground / distance, deliberate negative space for live copy. Make a separate mobile composition instead of relying on a center crop. |
+| Composition | Frame the room as a complete, lived-in set: show the wall-to-floor junctions and enough floor to understand the space, while keeping the camera close enough that the founders and interior details carry the frame. Use a natural eye-level or modestly raised 3/4 view, not a centered isometric diamond/triangle with a large empty floor. Make a separate mobile composition instead of relying on a center crop. |
 | Shapes and line | Organic contours and expressive perspective; dark colored outlines with varied weight. Strong outer silhouette, finer internal construction lines. A 2D/3D hybrid is fine for architecture or vehicles. |
 | Characters | Original Gleb and Sude designs with stable proportions, recognizable faces, poses, clothing, folds, accessories, and shoes. Preserve the green oversized hoodie for Gleb. Do not imitate a reference artist's character designs. |
 | Lighting | One motivated key light, colored rim/bounce light, local highlights, and contact shadows. Use light to guide attention, not blanket bloom. |
 | Materials and details | Show believable seams, fasteners, reflections, wear, windows, cables, signage shapes, road marks, plants, and small props when they explain place or character. No readable generated signage. |
 | Depth and texture | Layered atmospheric perspective and restrained grain. Keep edges clean at full size; avoid global pixelation, muddy shadows, random neon clutter, or glossy plastic 3D. |
-| Detail density | One primary story beat, a few secondary beats, and supporting environmental details. The headline area can be quieter; the rest of the scene should reward closer viewing. |
+| Detail density | One primary story beat, a few secondary beats, and supporting environmental details. The room should feel furnished and actively used—purposeful furniture, work surfaces, storage, lighting, and small personal objects—without random clutter. The headline area can be quieter; the rest of the scene should reward closer viewing. |
 
 ### Palette
 
@@ -56,7 +56,7 @@ This is an art-production map, not a content or product-architecture change. Fin
 
 | Section | Visual job | Asset direction |
 |---|---|---|
-| Hero / countdown | Introduce the founders, creative-team premise, and 01.01.2027 launch | One original cinematic keyframe with Gleb and Sude in a coherent scene. Integrate the countdown as a designed in-world object or a clear neighboring UI panel; never bake digits into the image. Prepare wide desktop and vertical mobile art direction. |
+| Hero / countdown | Introduce the founders, creative-team premise, and 01.01.2027 launch | One original cinematic keyframe with Gleb and Sude in a coherent, richly furnished room. Keep the whole room legible (walls, wall-to-floor edges, and floor) while moving closer to the characters and useful interior detail; avoid an empty, centered isometric triangle. Integrate the countdown as a designed in-world object or a clear neighboring UI panel; never bake digits into the image. Prepare wide desktop and vertical mobile art direction. |
 | Team | Make Gleb and Sude immediately recognizable | Character sheet first; then two cleanly separated portraits/full-body poses with expressions and clothing detail. Preserve tap-to-interact behavior. |
 | Audience / community | Show the people and creative energy around Sude / Girco | A distinct community vignette, not a duplicate hero or a generic icon card. Existing links and copy stay live. |
 | Build in public | Make progress concrete and human | A compact editorial timeline / workbench vignette. Keep the existing milestone text and progress meaning intact. |

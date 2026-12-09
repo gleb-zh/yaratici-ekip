@@ -1,0 +1,11 @@
+{
+  "_help": "level per zone: 0 = empty (dashed red outline, something is missing), 1 = basic (bare, cheap furniture), 2 = upgraded (better furniture, equipment, lamp). Change a number and publish this file; no rebuild needed.",
+  "zones": [
+    { "id": "product", "title": "Product", "level": 1 },
+    { "id": "community", "title": "Community", "level": 1 },
+    { "id": "finance", "title": "Finance", "level": 0 },
+    { "id": "legal", "title": "Legal", "level": 0 },
+    { "id": "content", "title": "Content studio", "level": 0 },
+    { "id": "infra", "title": "Infrastructure", "level": 0 }
+  ]
+}

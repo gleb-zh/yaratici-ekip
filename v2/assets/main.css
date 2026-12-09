@@ -1922,3 +1922,98 @@ input:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .tr-hero::after { display: none; }
 }
+
+/* V2 founder section: name the real people separately from their in-room sprites. */
+.tr-founders {
+  position: relative;
+  max-width: 1120px;
+  padding-top: clamp(52px, 8vw, 96px);
+  padding-bottom: clamp(56px, 8vw, 100px);
+}
+.tr-founder-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2.4vw, 28px);
+  margin-top: clamp(28px, 4vw, 46px);
+}
+.tr-founder-card {
+  position: relative;
+  min-height: 245px;
+  padding: clamp(22px, 3.4vw, 38px);
+  overflow: hidden;
+  border: 1px solid #3a3538;
+  background: linear-gradient(145deg, #17171c 0%, #101116 74%);
+  box-shadow: 5px 5px 0 #2a2023;
+}
+.tr-founder-card::after {
+  position: absolute;
+  right: -34px;
+  bottom: -82px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: .12;
+  content: "";
+  pointer-events: none;
+}
+.tr-founder-card.is-gleb { color: #a4bd80; }
+.tr-founder-card.is-sude { color: #f07878; }
+.tr-founder-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #3a3538;
+  color: #aaa5a3;
+  font-family: var(--pixel);
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+.tr-founder-index { color: currentColor; }
+.tr-founder-label { color: #aaa5a3; }
+.tr-founder-card h3 {
+  margin: 24px 0 8px;
+  color: #fffaf3;
+  font-family: var(--display);
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -.05em;
+  line-height: 1;
+}
+.tr-founder-role {
+  margin: 0;
+  color: currentColor;
+  font-family: var(--pixel);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.6;
+}
+.tr-founder-note {
+  max-width: 36ch;
+  margin: 13px 0 24px;
+  color: #d0c9c4;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.tr-founder-links { display: flex; gap: 10px; flex-wrap: wrap; }
+.tr-founder-links a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  padding: 0 12px;
+  border: 1px solid #575052;
+  color: #fffaf3;
+  font-family: var(--pixel);
+  font-size: 10px;
+  text-decoration: none;
+}
+.tr-founder-links a:hover { border-color: currentColor; color: currentColor; }
+@media (max-width: 620px) {
+  .tr-founder-grid { grid-template-columns: 1fr; }
+  .tr-founder-card { min-height: 0; }
+}

@@ -1,6 +1,6 @@
 # V3 — Hero scene implementation plan
 
-This is a separate, static hero prototype at `/v3/` (Turkish) and `/v3/en/` (English). It does not replace the root site or V1/V2. The scene is original SVG/CSS/HTML, not generated raster artwork.
+This was a separate, static hero prototype at `/v3/` (Turkish) and `/v3/en/` (English). Owner review rejected its character art as visibly weaker than the original Girco style; those URLs now redirect to the original root site. Keep this as the scope record only, not as approved art direction.
 
 ## What to build
 
